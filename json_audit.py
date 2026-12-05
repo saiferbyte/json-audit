@@ -93,8 +93,7 @@ def main() -> int:
             print(msg)
 
     status = "completed with errors" if has_errors else "passed"
-    print(f"
-Audit {status}: {len(files)} file(s) scanned.")
+    print(f"\nAudit {status}: {len(files)} file(s) scanned.")
     return 1 if has_errors else 0
 
 
